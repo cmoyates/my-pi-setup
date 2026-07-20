@@ -1,6 +1,6 @@
 # my pi setup
 
-My opinionated setup for [pi](https://github.com/badlogic/pi-mono). It adds:
+My setup for [pi](https://github.com/badlogic/pi-mono). It adds:
 
 - background terminals with a management UI
 - subagents backed by pi, Claude Code, or Codex
