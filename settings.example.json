@@ -1,0 +1,11 @@
+{
+  "defaultProvider": "openai-codex",
+  "defaultModel": "gpt-5.6-sol",
+  "defaultThinkingLevel": "low",
+  "packages": [
+    "git:github.com/cmoyates/my-pi-setup",
+    "npm:pi-mcp-adapter",
+    "npm:@pi-kaush/pi-inline-skill-identifier"
+  ],
+  "theme": "dark"
+}

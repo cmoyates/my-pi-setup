@@ -1,0 +1,28 @@
+# Dependencies and generated executables
+node_modules/
+bin/
+
+# Pi runtime and private state
+sessions/
+workflows/
+auth.json
+settings.json
+trust.json
+models-store.json
+mcp-cache.json
+mcp-onboarding.json
+mcp-oauth/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Local files
+.DS_Store
+*.log
+*.tmp
+*.swp
+.vscode/
+.idea/
