@@ -6,6 +6,7 @@ My setup for [pi](https://github.com/badlogic/pi-mono). It adds:
 - subagents backed by pi, Claude Code, or Codex
 - sandboxed multi-agent workflows
 - first-class `fd` and `rg` tools
+- Firecrawl-powered web search, page scraping, and site crawling
 - live context-window usage in the status bar and system prompt
 - `/cd` and `/clear` commands
 - optional destructive-command protection through [DCG](https://github.com/Dicklesworthstone/destructive_command_guard)

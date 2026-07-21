@@ -8,6 +8,16 @@ pi install git:github.com/cmoyates/my-pi-setup
 
 Pi clones the repository, installs its dependencies, and loads the declared extensions and skills.
 
+## Configure Firecrawl
+
+The `search`, `scrape`, and `crawl` tools require a [Firecrawl API key](https://www.firecrawl.dev/). Add it to `~/.pi/agent/.env`:
+
+```sh
+FIRECRAWL_API_KEY=fc-YOUR-API-KEY
+```
+
+You can also provide `FIRECRAWL_API_KEY` in Pi's process environment.
+
 ## Install the companion packages
 
 ```sh
